@@ -16,7 +16,6 @@ This project predicts housing prices using machine learning regression models.
 
 ## 📊 Results
 Linear Regression R2: 0.66  
-Tuned Random Forest R2: (isi hasil kamu)
 
 ## 💾 Model
 Saved as housing_model.pkl
